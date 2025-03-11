@@ -1,0 +1,17 @@
+,category,term,number_of_genes,number_of_genes_in_background,ncbiTaxonId,inputGenes,preferredNames,p_value,fdr,description
+7,Process,GO:0014894,2,10,10090,"HDAC4,DAG1","Hdac4,Dag1",7.73e-06,0.0408,Response to denervation involved in regulation of muscle adaptation
+8,Component,GO:0005856,6,2401,10090,"RDX,NUSAP1,ACTG1,HDAC4,CROCC,DAG1","Rdx,Nusap1,Actg1,Hdac4,Crocc,Dag1",4.09e-05,0.0403,Cytoskeleton
+9,Component,GO:0005925,3,196,10090,"RDX,ACTG1,DAG1","Rdx,Actg1,Dag1",4.03e-05,0.0403,Focal adhesion
+10,Component,GO:0015629,4,510,10090,"RDX,ACTG1,HDAC4,CROCC","Rdx,Actg1,Hdac4,Crocc",1.97e-05,0.0403,Actin cytoskeleton
+11,Component,GO:0030016,3,251,10090,"ACTG1,HDAC4,DAG1","Actg1,Hdac4,Dag1",8.33e-05,0.0403,Myofibril
+12,Component,GO:0043034,2,18,10090,"ACTG1,DAG1","Actg1,Dag1",2.22e-05,0.0403,Costamere
+15,RCTM,MMU-437239,2,36,10090,"RDX,ACTG1","Rdx,Actg1",8.19e-05,0.0344,Recycling pathway of L1
+3,COMPARTMENTS,GOCC:0030016,3,220,10090,"ACTG1,HDAC4,DAG1","Actg1,Hdac4,Dag1",5.66e-05,0.0312,Myofibril
+4,COMPARTMENTS,GOCC:0030054,5,1534,10090,"RDX,EPHA7,ACTG1,HDAC4,DAG1","Rdx,Epha7,Actg1,Hdac4,Dag1",8.06e-05,0.0312,Cell junction
+6,Process,GO:0051128,7,2546,10090,"RDX,EPHA7,NUSAP1,ACTG1,HDAC4,CROCC,DAG1","Rdx,Epha7,Nusap1,Actg1,Hdac4,Crocc,Dag1",2.12e-06,0.0168,Regulation of cellular component organization
+2,COMPARTMENTS,GOCC:0043034,2,18,10090,"ACTG1,DAG1","Actg1,Dag1",2.22e-05,0.0163,Costamere
+13,Keyword,KW-0206,5,1189,10090,"RDX,NUSAP1,ACTG1,CROCC,DAG1","Rdx,Nusap1,Actg1,Crocc,Dag1",2.36e-05,0.0127,Cytoskeleton
+1,COMPARTMENTS,GOCC:0015629,4,408,10090,"RDX,ACTG1,HDAC4,CROCC","Rdx,Actg1,Hdac4,Crocc",8.22e-06,0.0091,Actin cytoskeleton
+0,COMPARTMENTS,GOCC:0005856,6,1564,10090,"RDX,NUSAP1,ACTG1,HDAC4,CROCC,DAG1","Rdx,Nusap1,Actg1,Hdac4,Crocc,Dag1",3.37e-06,0.0074,Cytoskeleton
+5,Process,GO:0044087,6,1031,10090,"RDX,EPHA7,ACTG1,HDAC4,CROCC,DAG1","Rdx,Epha7,Actg1,Hdac4,Crocc,Dag1",2.91e-07,0.0046,Regulation of cellular component biogenesis
+14,RCTM,MMU-422475,4,268,10090,"RDX,EPHA7,ACTG1,DAG1","Rdx,Epha7,Actg1,Dag1",1.58e-06,0.0027,Axon guidance
