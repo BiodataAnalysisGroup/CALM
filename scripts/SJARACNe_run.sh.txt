@@ -1,0 +1,19 @@
+# For AST23
+
+sjaracne local -e Run/CALM/SJARACNe/AST23/AST23.4335_166.exp -g Run/CALM/SJARACNe/AST23/TF/AST23.362_166.tf_cleaned -o Run/CALM/SJARACNe/AST23/TF/ -tmp ~/tmp/tmp -pc 0.01
+
+rm -r ~/tmp/tmp
+
+sjaracne local -e Run/CALM/SJARACNe/AST23/AST23.4335_166.exp -g Run/CALM/SJARACNe/AST23/SIG/AST23.1913_166.sig_cleaned -o Run/CALM/SJARACNe/AST23/SIG/ -tmp ~/tmp/tmp -pc 0.01
+
+rm -r ~/tmp/tmp
+
+# For Isogenic
+
+sjaracne local -e Run/CALM/SJARACNe/Isogenic/Isogenic.4059_235.exp -g Run/CALM/SJARACNe/AST23/TF/Isogenic.349_235.tf_cleaned -o Run/CALM/SJARACNe/AST23/TF/ -tmp ~/tmp/tmp -pc 0.01
+
+rm -r ~/tmp/tmp
+
+sjaracne local -e Run/CALM/SJARACNe/Isogenic/Isogenic.4059_235.exp -g Run/CALM/SJARACNe/AST23/SIG/Isogenic.1836_235.sig_cleaned -o Run/CALM/SJARACNe/AST23/SIG/ -tmp ~/tmp/tmp -pc 0.01
+
+rm -r ~/tmp/tmp
