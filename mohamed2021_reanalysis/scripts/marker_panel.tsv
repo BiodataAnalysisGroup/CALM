@@ -1,0 +1,58 @@
+group	gene	source
+Pan-neuronal	STMN2	literature
+Pan-neuronal	SYT1	literature
+Pan-neuronal	SNAP25	literature
+Pan-neuronal	RBFOX3	literature
+Pan-neuronal	DCX	literature
+DA neuron	TH	literature
+DA neuron	NR4A2	literature
+DA neuron	LMX1B	literature
+DA neuron	FOXA2	literature
+DA neuron	KCNJ6	literature
+DA neuron	SLC18A2	literature
+DA neuron	DDC	literature
+DA neuron	EN1	literature
+Glutamatergic	SLC17A6	literature
+Glutamatergic	SLC17A7	literature
+GABAergic	GAD1	literature
+GABAergic	GAD2	literature
+GABAergic	SLC32A1	literature
+Neural progenitor	SOX2	literature
+Neural progenitor	NES	literature
+Neural progenitor	ASCL1	literature
+Neural progenitor	NEUROG2	literature
+Neural progenitor	SCG2	authors
+Neural progenitor	NRN1	authors
+Proliferating	MKI67	literature
+Proliferating	TOP2A	literature
+Radial glia	VIM	literature
+Radial glia	HES1	literature
+Radial glia	FABP7	literature
+Radial glia	HOPX	literature
+Astrocyte	AQP4	literature
+Astrocyte	GFAP	literature
+Astrocyte	S100B	literature
+Astrocyte	SLC1A3	literature
+Astrocyte	APOE	literature
+Astrocyte	CLU	authors
+Oligodendrocyte line.	OLIG1	literature
+Oligodendrocyte line.	OLIG2	literature
+Oligodendrocyte line.	SOX10	literature
+Oligodendrocyte line.	PDGFRA	literature
+Oligodendrocyte line.	PLP1	literature
+Oligodendrocyte line.	MBP	literature
+Oligodendrocyte line.	RPS24	authors
+Oligodendrocyte line.	RPL12	authors
+Oligodendrocyte line.	FTH1	authors
+Epithelial	KRT8	literature
+Epithelial	KRT18	literature
+Epithelial	TTR	literature
+Epithelial	FOXJ1	literature
+Epithelial	GDF15	authors
+Epithelial	ATF5	authors
+Epithelial	DDIT3	authors
+Epithelial	SQSTM1	authors
+Fibroblast-like	COL1A1	literature
+Fibroblast-like	COL3A1	literature
+Fibroblast-like	DCN	literature
+Fibroblast-like	LUM	literature
